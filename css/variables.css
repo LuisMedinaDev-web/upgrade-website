@@ -1,0 +1,31 @@
+:root {
+  /* === FONDOS PRINCIPALES === */
+  --bg-dark-primary: #032121; /* Fondo Hero, Trust & Security y Banner CTA */
+  --bg-dark-surface: #073333; /* Tarjetas internas oscuras y bordes sutiles */
+  --bg-dark-card-alt: #0b2626; /* Tarjeta oscura en Bento Grid (Goals) y Testimonio central */
+  --bg-light-primary: #ffffff; /* Fondo general de secciones claras y Footer */
+  --bg-light-surface: #f4f6f8; /* Fondo de tarjetas claras en Bento Grid y contenedor mockups */
+
+  /* === COLORES DE MARCA Y ACENTOS === */
+  --brand-green: #00b853; /* Botones principales (Get Started, Open Account, View More) */
+  --brand-green-hover: #009c46; /* Estado hover de botones principales */
+  --brand-emerald: #0a6e4d; /* Barra horizontal de logos (Sponsors) y tarjeta Services */
+  --brand-lime: #e4fa79; /* Tarjeta activa "Expense Tracker" y tarjeta "100% Dedication" */
+  --brand-gold-star: #f5b942; /* Estrellas de calificación en Testimonios */
+
+  /* === TEXTOS === */
+  --text-on-dark: #ffffff; /* Títulos y texto principal sobre fondos oscuros */
+  --text-on-dark-muted: #9eb5b5; /* Párrafos secundarios sobre fondos oscuros */
+  --text-on-light: #0a1f1f; /* Títulos y texto principal sobre fondos claros y lima */
+  --text-on-light-muted: #5c6e6e; /* Párrafos secundarios sobre fondos claros */
+
+  /* === BORDES === */
+  --border-light: #e2e8ec; /* Bordes finos en tarjetas claras y botones outline claros */
+  --border-dark: rgba(
+    255,
+    255,
+    255,
+    0.2
+  ); /* Borde del botón "Sign In" y cuadrícula del Hero */
+  --shadow-card: 0 12px 32px rgba(3, 33, 33, 0.06); /* Sombra suave para tarjetas elevadas */
+}
